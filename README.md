@@ -68,7 +68,7 @@ For questions or enquiries regarding the DMEAS project, please contact:
 
 **DMEAS Development Team**
 
-Email: [Insert project contact email]
+Email: sithumsanjaya2@gmail.com
 
 ---
 
