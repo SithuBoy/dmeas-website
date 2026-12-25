@@ -214,7 +214,7 @@ For privacy-related questions, concerns, or requests, please contact:
 
 **Responsible Team:** DMEAS Development Team
 
-**Email:** [Insert project contact email]
+**Email:** sithumsanjaya2@gmail.com
 
 ## 14. Academic Project Disclaimer
 
